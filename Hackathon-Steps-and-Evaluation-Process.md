@@ -1,4 +1,3 @@
-## Hackathon Steps and Evaluation 
 1. Level One: Integration of two HISs
 - In this level, participants are expected to select a use-case from the available lists and try to integrate those two participating HIS applications. so the expectation is to understand the API of the participating applications and using the OpenHIM mediator to rearrange from the input sending application API to the output accepting API and send it to the receiving end. 
 2. Level Two: Use terminology service
