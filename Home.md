@@ -7,9 +7,3 @@ A defined milestone with details of implementation specification helps realizati
 Awareness creating technical events can support stakeholders' engagement in pushing forward the implementation and piloting process of those desperate applications. Hackathons and connecthatons privilege professionals around the eHA community to understand the benefit of having a business architecture that entertains every participant’s desire towards digitalization and data use. Besides, new graduates of Information Technology take advantage of such events to familiarize themselves with the health system business process. The awareness creation helps as a bridge newcomer to the health information system get a brief look at the profession and join the area as developers, and implementers. 
 This concept note briefs the benefit of conducting hackathons and connecthtatons. It also discusses the pre-hackathon, hackathons, and post-hackathon procedures and activities. Use case and user story preparations, as prerequisites before the event, helps participants get an insight into the area of expertise and understand the expectations and outcomes of the event. On top of that, the schedule and post-hackathon engagements are also discussed in brief. 
 
-
-### Inform must-have tools 
-* Postman
-* Code editor (E.g., Atom, Visual Studio Code, sublime)
-* Hack
-
