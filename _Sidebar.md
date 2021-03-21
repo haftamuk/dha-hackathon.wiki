@@ -10,5 +10,5 @@
 ## 5.2. [Use-Case 2](https://github.com/haftamuk/dha-hackathon/wiki/Use-Case-2)
 
 ## 5.3. [Use-Case 3](https://github.com/haftamuk/dha-hackathon/wiki/Use-Case-3)
-
-# 6. [Post Hack](https://github.com/haftamuk/dha-hackathon/wiki/Post-Hack)
+# 6. [Hackathon Steps and Evaluation Process](https://github.com/haftamuk/dha-hackathon/wiki/Hackathon-Steps-and-Evaluation-Process)
+# 7. [Post Hack](https://github.com/haftamuk/dha-hackathon/wiki/Post-Hack)
