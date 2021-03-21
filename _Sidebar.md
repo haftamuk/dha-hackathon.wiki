@@ -2,6 +2,7 @@
 # 2. [Rationale](Rationale)
 # 3. [Objective](Objective)
 # 4. [Pre-Hack](https://github.com/haftamuk/dha-hackathon/wiki/Pre-Hack)
+# 5. [Development Environment](https://github.com/haftamuk/dha-hackathon/wiki/Development-Environment)
 # 5. Hackathon Usecase
 
 ## 5.1. [Use-Case 1](https://github.com/haftamuk/dha-hackathon/wiki/Use-Case-1)
