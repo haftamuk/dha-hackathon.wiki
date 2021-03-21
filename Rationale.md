@@ -1,0 +1,1 @@
+eHA is an architecture blueprint. Implementation of each component and process framework is the ultimate goal of eHA. So, socializing eHA by conducting hackathons can serve as a means to solve actionable interoperability problems following the eHA technical specification.
