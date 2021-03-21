@@ -1,5 +1,5 @@
 # 1. [Home](Home)
-# 2. Rationale
+# 2. [Rationale](Rationale)
 # 3. [Objective](Objective)
 # 4. [Pre-Hack](https://github.com/haftamuk/dha-hackathon/wiki/Pre-Hack)
 # 5. Hackathon Usecase
