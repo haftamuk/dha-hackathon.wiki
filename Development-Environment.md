@@ -3,6 +3,7 @@
 * NodeJS https://nodejs.org/en/download/
 * git https://git-scm.com/download/win
 * Hack
+* Chrome Json viewer
 
 Local instance
 * OpenHIM http://openhim.org/docs/installation/npm
