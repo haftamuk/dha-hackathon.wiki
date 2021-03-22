@@ -1,6 +1,7 @@
-* Postman
+* Postman https://www.postman.com/downloads/
 * Code editor (E.g., Atom, Visual Studio Code, sublime)
+* NodeJS https://nodejs.org/en/download/
 * Hack
 
 Local instance
-* OpenHIM
+* OpenHIM http://openhim.org/docs/installation/npm
